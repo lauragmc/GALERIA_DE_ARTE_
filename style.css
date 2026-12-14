@@ -197,21 +197,21 @@ footer {
     gap: 25px;
 }
 
-.Obra {
+.obra {
     background-color: #FFFFFF;
     padding: 15px;
     border-radius: 6px;
     box-shadow: 0 3px 10px rgba(0,0,0,0.10);
 }
 
-.Obra img {
+.obra img {
     width: 100%;
     height: 220px;
     object-fit: cover;
     border-radius: 4px;
 }
 
-.Obra h3 {
+.obra h3 {
     color: #B89562;
     margin: 12px 0;
 }
