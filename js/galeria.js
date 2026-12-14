@@ -13,7 +13,7 @@ function cerrarModal() {
 
 // 3. FUNCIÓN PARA ELIMINAR UNA OBRA
 function eliminarObra(boton) {
-    const Obra = boton.closest(".Obra");
+    const obra = boton.closest(".obra");
 
     if (confirm("¿Estás seguro de que deseas eliminar esta imagen?")) {
         obra.remove();
