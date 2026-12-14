@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Arte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Galería de Arte</h1>
+            <p>Un espacio para la inspiración</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor-galeria">
+
+        <h2>Nuestra Galería</h2>
+
+        <p class="descripcion-galeria">
+            Descubre nuestra colección de obras de arte.
+            Haz clic en una imagen para conocer más detalles.
+        </p>
+
+        <section class="grilla-galeria" id="grillaGaleria">
+
+            <article class="obra">
+                <img src="imagenes/obra1.jpg" alt="Obra artística 1">
+                <h3>Arte Abstracto</h3>
+                <p>Una expresión de colores y emociones.</p>
+                <button class="btn-detalles"
+                    data-titulo="Arte Abstracto"
+                    data-descripcion="Una obra que representa emociones mediante el paisaje en un atardecer.">
+                    Ver detalles
+                </button>
+                <button class="btn-eliminar">Eliminar imagen</button>
+            </article>
+
+            <article class="obra">
+                <img src="imagenes/obra2.jpg" alt="Obra artística 2">
+                <h3>Cuadro en óleo</h3>
+                <p>La belleza de la naturaleza.</p>
+                <button class="btn-detalles"
+                    data-titulo="Paisaje Natural"
+                    data-descripcion="Una representación artística de la tranquilidad de la naturaleza.">
+                    Ver detalles
+                </button>
+                <button class="btn-eliminar">Eliminar imagen</button>
+            </article>
+
+            <article class="obra">
+                <img src="imagenes/obra3.jpg" alt="Obra artística 3">
+                <h3>Paisaje Cordillerano</h3>
+                <p>Creatividad y expresión contemporánea.</p>
+                <button class="btn-detalles"
+                    data-titulo="Arte Moderno"
+                    data-descripcion="Una obra que destaca por la calidad en la pintura y en la representación del paisaje.">
+                    Ver detalles
+                </button>
+                <button class="btn-eliminar">Eliminar imagen</button>
+            </article>
+
+            <article class="obra">
+                <img src="imagenes/obra4.jpg" alt="Obra artística 4">
+                <h3>Arte Clásico</h3>
+                <p>Inspiración y elegancia en la naturaleza.</p>
+                <button class="btn-detalles"
+                    data-titulo="Arte Clásico"
+                    data-descripcion="Una obra inspirada en la paz que refleja la naturaleza.">
+                    Ver detalles
+                </button>
+                <button class="btn-eliminar">Eliminar imagen</button>
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- VENTANA MODAL -->
+
+    <div id="modal" class="modal">
+        <div class="modal-contenido">
+            <button id="cerrarModal" class="cerrar-modal">X</button>
+            <h2 id="modalTitulo"></h2>
+            <p id="modalDescripcion"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Galería de Arte. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/galeria.js"></script>
+
+</body>
+</html>
